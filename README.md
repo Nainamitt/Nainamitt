@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Naina Mittal
 
-<!--
-**Nainamitt/Nainamitt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE @ Galgotias University  
+💻 Full-Stack Developer | Java | DSA | MERN Stack | OOPS | SDE
+🌱 Exploring new tech through practical projects and deepening my problem-solving expertise.
+📫 Reach me at: nainamittal063@gmail.com 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Technologies & Tools
+
+- 💡 **Languages:** Java, JavaScript, Python, SQL  
+- 🌐 **Web:** React.js, Node.js, Express, MongoDB  
+- 🎨 **Styling:**  Bootstrap  
+- 🧠 **DSA:** Solved 250+ problems on LeetCode & GeeksforGeeks  
+- ⚙️ **Tools:** Git, GitHub,VS Code  
+
+---
+
+## 🧩 Projects
+   
+- 📚 **Dictionary App** - User-friendly dictionary tool developed to look up word meanings in real time.
+- 🌦️ **Weather App** – Weather App built with JavaScript that fetches real-time data from a live API
+- 📝 **Blog Template** - Responsive blog design template with a focus on readability and user experience. 
+
+---
+
+## 📫 Connect with Me
+
+- [LinkedIn](www.linkedin.com/in/naina-mittal-99536b252)  
+- [GitHub](https://github.com/Nainamitt)
+
+
